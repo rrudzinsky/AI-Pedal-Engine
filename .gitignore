@@ -1,0 +1,13 @@
+# Ignore Jupyter background system files
+.ipynb_checkpoints/
+__pycache__/
+
+# Failsafe: Never allow audio or AI weight files to upload
+*.wav
+*.aif
+*.pth
+*.pt
+
+# Failsafe: Never allow Ableton backups to upload
+Backup/
+*.als
